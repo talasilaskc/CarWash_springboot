@@ -1,0 +1,39 @@
+HELP.md
+target/
+
+### Maven Wrapper
+.mvn/wrapper/maven-wrapper.jar
+
+### IDE Files
+.idea/
+*.iml
+.project
+.classpath
+.settings/
+.vscode/
+
+### Build folders
+build/
+dist/
+nbbuild/
+nbdist/
+
+### Logs
+*.log
+
+### OS files
+.DS_Store
+Thumbs.db
+
+### Spring Boot builds
+*.jar
+*.war
+*.ear
+
+### Environment files
+.env
+application-local.properties
+
+### Temp
+*.tmp
+*.swp
